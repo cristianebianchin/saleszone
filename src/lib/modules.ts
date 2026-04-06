@@ -72,7 +72,7 @@ const MKTP_SQUADS: readonly SquadDef[] = [
     name: "Marketplace",
     marketing: "Rodrigo Guirado",
     preVenda: "Karoane Izabela Soares",  // multiple presellers, using first as squad representative
-    venda: "Nevine",
+    venda: "Nevine Saratt",
     empreendimentos: [], // TODO: populate with MKTP empreendimentos (all non-active/closed groups)
   },
 ] as const;
@@ -84,10 +84,10 @@ const MKTP_CONFIG: ModuleConfig = {
   pipelineId: 37,
   metaAdsAccountId: "act_799783985155825",
   squads: MKTP_SQUADS,
-  closers: ["Nevine", "Willian Miranda"],
+  closers: ["Nevine Saratt", "Willian Miranda"],
   presellers: ["Karoane Izabela Soares", "Karoline Borges"],
   squadCloserMap: {
-    1: [0, 1], // Nevine, Willian Miranda
+    1: [0, 1], // Nevine Saratt, Willian Miranda
   },
   tablePrefix: "mktp",
   apiBase: "/api/mktp",
